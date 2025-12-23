@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Workspace
+   version = "1.0">
+   <Group
+      location = "group:Phase1"
+      name = "Phase1">
+      <Group
+         location = "group:ArrayBasics"
+         name = "ArrayBasics">
+         <FileRef
+            location = "group:FindLargestElement.playground">
+         </FileRef>
+      </Group>
+   </Group>
+</Workspace>
